@@ -8,7 +8,7 @@ An AI coding skill that makes AI-generated code **faster for senior engineers to
 ## The problem
 
 AI lets teams write code much faster than before, but every change still needs a human
-reviewer, and that's usually the same few senior engineers. They spend their days
+reviewer (in 2026 Q4), and that's usually the same few senior engineers. They spend their days
 switching between projects, rebuilding each author's reasoning from scratch: *What is
 this for? What if it runs twice? What if two users hit it at once? What's the max
 value? What did they consider and what did they miss?* It's exhausting, and it leaves
